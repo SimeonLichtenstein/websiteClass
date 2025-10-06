@@ -1,0 +1,13 @@
+h1 {
+    text-align: center;
+}
+
+p {
+    width: 800px;
+    margin: 0 auto;
+}
+
+#line1 {
+    color:royalblue;
+    background-color: antiquewhite;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1 style="color:blueviolet; font-size: 48px;">
+        Hello World
+    </h1>
+    <h3>
+        A Substantial title
+    </h3>
+    <p id = 'line1'>
+        <b>One </b> day a <i> squirrel</i> scampered down a tree in hopes of refinding her acorn
+    </p>
+    <button id = 'naviageButton'>Go to another page</button>
+    <script>
+        const naviageButton = document.getElementById('navigateButton')
+        naviageButton.addEventListener('click', function(){
+            // Need to add test.html in canvas
+            window.location.href = 'test.html'
+        })
+    </script>
+    <p>
+        Yet when we dropped to her spot, her lot was lost and she swore with scorn
+    </p>
+    <a href="https://www.northeastern.edu">NEU! Go Huskies</a>
+
+    <ul>
+        <li>apple</li>
+        <li>acorn</li>
+        <li>aardvark</li>
+        <li>andover</li>
+        <li>actually</li>
+    </ul>
+    <img src="https://s7.orientaltrading.com/is/image/OrientalTrading/32130?$PDP_VIEWER_IMAGE$" alt="" width = 500>
+
+</body>
+</html>
